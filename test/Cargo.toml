@@ -1,0 +1,7 @@
+[workspace]
+resolver = "3"
+members = ["good", "bad", "shared"]
+
+[workspace.dependencies]
+anyhow = "1.0"
+serde = "1.0"

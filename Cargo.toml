@@ -1,0 +1,13 @@
+[package]
+name = "cargo-enforce-shared-workspace-deps"
+version = "0.1.0"
+edition = "2024"
+description = "A Cargo plugin to enforce shared dependencies across workspace members."
+categories = ["command-line-utilities"]
+repository = "https://github.com/benfalk/cargo-enforce-shared-workspace-deps"
+license = "MIT"
+
+[dependencies]
+anyhow = "1.0"
+cargo_metadata = "0.23"
+toml = "0.9"
